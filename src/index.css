@@ -1,0 +1,58 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+.counter-box {
+  width: 250px;
+  margin: 60px auto;
+  padding: 25px;
+  border-radius: 12px;
+  background: #f5f5f5;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  font-family: sans-serif;
+}
+
+.counter-number {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  width: 55px;
+  height: 55px;
+  font-size: 32px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.plus {
+  background: #4caf50;
+  color: white;
+}
+
+.minus {
+  background: #f44336;
+  color: white;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+}
+
+.disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
